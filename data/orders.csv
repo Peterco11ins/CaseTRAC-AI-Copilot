@@ -1,0 +1,21 @@
+Order ID,Country,Part,Contractor,Current Stage,Ordered,Manufacturing,Quality Check,Shipped,Delivered,Days Behind,Supplier Inventory Low,Prior Vendor Delays,OEM Backlog,Tier2 Supplier Issue,Export Hold,Customs Hold,Funding Pending,Shipping Congestion,Training Conflict,Due Date
+FMS-102,Japan,F-16 Wing Assembly,Lockheed Martin,Manufacturing,Complete,Behind Schedule,Pending,Pending,Pending,12,Yes,0,No,No,No,No,No,No,No,2026-04-30
+FMS-205,Poland,F-35 Avionics Module,Northrop Grumman,Quality Check,Complete,Complete,In Progress,Pending,Pending,0,No,0,No,No,No,No,No,No,No,2026-05-18
+FMS-310,Egypt,C-130 Engine Component,Rolls-Royce,Shipped,Complete,Complete,Complete,In Transit,Pending,0,No,0,No,No,No,No,No,No,No,2026-03-25
+FMS-118,Saudi Arabia,Patriot Missile Guidance Unit,Raytheon,Manufacturing,Complete,Behind Schedule,Pending,Pending,Pending,8,No,0,No,No,Yes,No,No,No,No,2026-03-20
+FMS-087,Taiwan,F-16 Radar Subsystem,BAE Systems,Manufacturing,Complete,Behind Schedule,Pending,Pending,Pending,21,No,3,Yes,No,No,No,No,No,No,2026-02-28
+FMS-143,South Korea,KC-46 Fuel System Part,Boeing,Ordered,Complete,Not Started,Pending,Pending,Pending,0,No,0,No,No,No,No,Yes,No,No,2026-06-10
+FMS-221,Israel,F-15 Landing Gear Assembly,Collins Aerospace,Quality Check,Complete,Complete,Behind Schedule,Pending,Pending,5,No,0,No,No,No,No,No,No,No,2026-04-15
+FMS-156,Australia,P-8 Sonar Module,Leonardo,Shipped,Complete,Complete,Complete,In Transit,Pending,0,No,0,No,No,No,No,No,Yes,No,2026-05-05
+FMS-199,Italy,F-35 Structural Component,Spirit AeroSystems,Delayed,Complete,Complete,Complete,Delayed,Pending,10,No,0,No,No,No,Yes,No,No,No,2026-01-15
+FMS-174,Norway,NH-90 Rotor Blade,Airbus Helicopters,Manufacturing,Complete,On Schedule,Pending,Pending,Pending,0,No,0,No,No,No,No,No,No,No,2026-07-22
+FMS-133,Qatar,F-15 Mission Computer,General Dynamics,Manufacturing,Complete,Behind Schedule,Pending,Pending,Pending,6,No,0,No,Yes,No,No,No,No,No,2026-06-30
+FMS-162,United Kingdom,Typhoon Avionics Rack,BAE Systems,Delivered,Complete,Complete,Complete,Complete,Complete,0,No,0,No,No,No,No,No,No,No,2026-02-01
+FMS-188,Bahrain,F-16 Engine Fan Blade,Pratt & Whitney,Delayed,Complete,Complete,Complete,Delayed,Pending,7,No,0,No,No,No,Yes,No,No,No,2026-02-10
+FMS-147,Canada,CF-18 Hydraulic Actuator,Magellan Aerospace,Ordered,Complete,Not Started,Pending,Pending,Pending,0,No,0,No,No,No,No,Yes,No,No,2026-07-05
+FMS-129,Singapore,F-15 Ejection Seat,Collins Aerospace,Shipped,Complete,Complete,Complete,In Transit,Pending,0,No,0,No,No,No,No,No,No,No,2026-05-18
+FMS-191,Greece,F-16 Canopy Assembly,PPG Aerospace,Manufacturing,Complete,On Schedule,Pending,Pending,Pending,0,No,0,No,No,No,No,No,No,No,2026-05-25
+FMS-115,Finland,F/A-18 Flight Control Unit,Honeywell,Quality Check,Complete,Complete,In Progress,Pending,Pending,0,No,0,No,No,No,No,No,No,No,2026-06-01
+FMS-208,Romania,F-16 Fuel Probe,ESG Elektronik,Manufacturing,Complete,Behind Schedule,Pending,Pending,Pending,4,No,0,No,No,No,No,No,No,Yes,2026-06-05
+FMS-124,Denmark,F-35 Helmet Display,Elbit Systems,Shipped,Complete,Complete,Complete,In Transit,Pending,0,No,0,No,No,No,No,No,No,No,2026-04-28
+FMS-177,UAE,THAAD Interceptor Component,Lockheed Martin,Manufacturing,Complete,On Schedule,Pending,Pending,Pending,0,No,0,No,No,No,No,No,No,No,2026-08-15
